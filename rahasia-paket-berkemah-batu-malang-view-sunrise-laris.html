@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 
 <head>
@@ -864,6 +864,10 @@
                 font-size: 1.2rem;
             }
         }
+            .breadcrumb-custom { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-size: .88rem; color: rgba(255,255,255,.85); margin-bottom: 14px; }
+        .breadcrumb-custom a { color: #6ee7a3; }
+        .summary-box { background: #f8fbf9; border-left: 4px solid var(--secondary); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px; }
+        .summary-title { font-weight: 700; color: var(--primary); font-size: 1.05rem; margin-bottom: 10px; }
     </style>
 
     <script type="application/ld+json">
@@ -925,9 +929,11 @@
                             Tentang</a></li>
                     <li class="nav-item"><a class="nav-link" href="paket.html"><i class="fas fa-tags me-1"></i>
                             Paket</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html"><i class="fas fa-images me-1"></i> Galeri</a></li>
                     <li class="nav-item"><a class="nav-link active" href="blog.html"><i
                                 class="fas fa-book-open me-1"></i>
                             Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html"><i class="fas fa-phone-alt me-1"></i> Kontak</a></li>
                     <li class="nav-item ms-lg-2">
                         <a href="https://api.whatsapp.com/send?phone=6281239225692&text=Halo%2C%20saya%20ingin%20tanya%20tentang%20paket%20camping."
                             class="btn-primary-custom" style="padding:9px 22px;font-size:.88rem;" target="_blank"
@@ -963,15 +969,8 @@
                         class="main-article-img">
 
                     <div class="article-content">
-                        <div class="toc-box" id="tocContainer">
-                            <div class="toc-header" id="tocToggle">
-                                <h4 class="toc-title"><i class="fas fa-list-ul me-2"></i> Daftar Isi</h4>
-                                <i class="fas fa-chevron-up"></i>
-                            </div>
-                            <div id="tocList"></div>
-                        </div>
-
-                        <p>Membawa tim kerja keluar dari rutinitas kantor yang monoton menuju alam terbuka bukan sekadar
+                        <div class="summary-box"><div class="summary-title"><i class="fas fa-align-left me-2"></i>Ringkasan</div>
+<p>Membawa tim kerja keluar dari rutinitas kantor yang monoton menuju alam terbuka bukan sekadar
                             tren, melainkan sebuah kebutuhan untuk menyegarkan kembali pikiran dan kekompakan. Banyak
                             klien HRD dan panitia acara perusahaan yang bertanya kepada kami, kenapa paket berkemah Batu
                             Malang dengan view sunrise selalu laris dipesan jauh-jauh hari, terutama ketika memasuki
@@ -982,6 +981,15 @@
                             meter di atas permukaan laut, kawasan ini menawarkan kombinasi sempurna antara udara sejuk
                             yang menenangkan, kontur alam yang mendukung berbagai aktivitas fisik, dan tentu saja, momen
                             matahari terbit yang spektakuler.</p>
+</div>
+
+<div class="toc-box" id="tocContainer">
+                            <div class="toc-header" id="tocToggle">
+                                <h4 class="toc-title"><i class="fas fa-list-ul me-2"></i> Daftar Isi</h4>
+                                <i class="fas fa-chevron-up"></i>
+                            </div>
+                            <div id="tocList"></div>
+                        </div>
 
                         <h2>Mengubah Dinamika Tim di Alam Terbuka</h2>
                         <p>Sebagai praktisi yang sudah bertahun-tahun merancang program outbound dan team building di

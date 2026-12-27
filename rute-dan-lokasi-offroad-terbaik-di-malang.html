@@ -836,6 +836,10 @@
                 font-size: 24px;
             }
         }
+            .breadcrumb-custom { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 8px; font-size: .88rem; color: rgba(255,255,255,.85); margin-bottom: 14px; }
+        .breadcrumb-custom a { color: #6ee7a3; }
+        .summary-box { background: #f8fbf9; border-left: 4px solid var(--secondary); border-radius: 10px; padding: 18px 22px; margin-bottom: 24px; }
+        .summary-title { font-weight: 700; color: var(--primary); font-size: 1.05rem; margin-bottom: 10px; }
     </style>
 
     <script type="application/ld+json">
@@ -897,9 +901,11 @@
                             Tentang</a></li>
                     <li class="nav-item"><a class="nav-link" href="paket.html"><i class="fas fa-tags me-1"></i>
                             Paket</a></li>
+                    <li class="nav-item"><a class="nav-link" href="galeri.html"><i class="fas fa-images me-1"></i> Galeri</a></li>
                     <li class="nav-item"><a class="nav-link active" href="blog.html"><i
                                 class="fas fa-book-open me-1"></i>
                             Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html"><i class="fas fa-phone-alt me-1"></i> Kontak</a></li>
                     <li class="nav-item ms-lg-2">
                         <a href="https://api.whatsapp.com/send?phone=6281239225692&text=Halo%2C%20saya%20ingin%20tanya%20tentang%20paket%20camping."
                             class="btn-primary-custom" style="padding:9px 22px;font-size:.88rem;" target="_blank"
@@ -936,13 +942,8 @@
                     <img src="img/rute-dan-lokasi-offroad-terbaik-di-malang.webp" alt="Rute dan Lokasi Offroad Terbaik di Malang" class="main-article-img">
 
                     <div class="article-content">
-                        <div class="toc-box" id="tocContainer">
-                            <div class="toc-header" id="tocToggle">
-                                <h4 class="toc-title">Daftar Isi</h4>
-                                <i class="fas fa-chevron-up"></i>
-                            </div>
-                            <div id="tocList"></div>
-                        </div>\n
+                        <div class="summary-box"><div class="summary-title"><i class="fas fa-align-left me-2"></i>Ringkasan</div>
+\n
 <p>Rute offroad terbaik di Malang tersebar di tiga kawasan utama, yaitu Batu, Malang selatan, dan jalur kaki Gunung Bromo, masing-masing punya karakter medan dan tingkat kesulitan berbeda. Pemilihan rute sebaiknya disesuaikan pengalaman peserta.</p>
 <ul>
     <li>Kawasan Batu umumnya menawarkan jalur perkebunan dan perbukitan yang relatif ramah pemula</li>
@@ -951,6 +952,15 @@
     <li>Waktu tempuh rute bervariasi antara satu hingga tiga jam tergantung jarak dan tingkat kesulitan</li>
     <li>Setiap lokasi memiliki spot foto khas yang menjadi daya tarik tersendiri</li>
 </ul>
+</div>
+
+<div class="toc-box" id="tocContainer">
+                            <div class="toc-header" id="tocToggle">
+                                <h4 class="toc-title">Daftar Isi</h4>
+                                <i class="fas fa-chevron-up"></i>
+                            </div>
+                            <div id="tocList"></div>
+                        </div>
 
 <h2>Apa Saja Pilihan Lokasi Offroad di Malang?</h2>
 <p>Pilihan lokasi offroad di Malang secara umum terbagi menjadi tiga kawasan utama, yakni Kota Batu, jalur menuju kaki Gunung Bromo, dan wilayah Malang selatan. Ketiganya menawarkan pengalaman berbeda sesuai kontur alamnya.</p>
@@ -1063,7 +1073,7 @@
         <div class="container">
             <h3
                 style="font-size: 1.6rem; font-weight: 700; color: var(--primary); margin-bottom: 30px; text-align: center;">
-                ARTIKEL TERKAIT</h3>
+                Baca Juga</h3>
             <div class="row justify-content-center g-4">
 
                 <div class="col-md-5">
