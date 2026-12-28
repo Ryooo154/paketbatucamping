@@ -1,0 +1,15 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.paketcampingbatu.web.id"
+        }
+      ],
+      "destination": "https://paketcampingbatu.web.id/$1",
+      "permanent": true
+    }
+  ]
+}
